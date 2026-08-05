@@ -1,0 +1,1135 @@
+{
+  "nodes": [
+    {
+      "id": "g0",
+      "type": "group",
+      "label": "devDependencies",
+      "x": 0,
+      "y": 0,
+      "width": 880,
+      "height": 520,
+      "color": "1"
+    },
+    {
+      "id": "n_package_devdependencies_types_node",
+      "type": "file",
+      "file": "@typesnode.md",
+      "x": 20,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_types_node",
+      "type": "file",
+      "file": "@typesnode_1.md",
+      "x": 220,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_types_react",
+      "type": "file",
+      "file": "@typesreact.md",
+      "x": 420,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_types_react",
+      "type": "file",
+      "file": "@typesreact_1.md",
+      "x": 620,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_types_react_dom",
+      "type": "file",
+      "file": "@typesreact-dom.md",
+      "x": 20,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_types_react_dom",
+      "type": "file",
+      "file": "@typesreact-dom_1.md",
+      "x": 220,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_babel_plugin_react_compiler",
+      "type": "file",
+      "file": "babel-plugin-react-compiler.md",
+      "x": 420,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_babel_plugin_react_compiler",
+      "type": "file",
+      "file": "babel-plugin-react-compiler_1.md",
+      "x": 620,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies",
+      "type": "file",
+      "file": "devDependencies.md",
+      "x": 20,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_eslint",
+      "type": "file",
+      "file": "eslint.md",
+      "x": 220,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eslint",
+      "type": "file",
+      "file": "eslint_1.md",
+      "x": 420,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_eslint_config_next",
+      "type": "file",
+      "file": "eslint-config-next.md",
+      "x": 620,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eslint_config_next",
+      "type": "file",
+      "file": "eslint-config-next_1.md",
+      "x": 20,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_typescript",
+      "type": "file",
+      "file": "typescript.md",
+      "x": 220,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_typescript",
+      "type": "file",
+      "file": "typescript_1.md",
+      "x": 420,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g1",
+      "type": "group",
+      "label": "compilerOptions",
+      "x": 960,
+      "y": 0,
+      "width": 880,
+      "height": 520,
+      "color": "2"
+    },
+    {
+      "id": "n_tsconfig_compileroptions_allowjs",
+      "type": "file",
+      "file": "allowJs.md",
+      "x": 980,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions",
+      "type": "file",
+      "file": "compilerOptions.md",
+      "x": 1180,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_esmoduleinterop",
+      "type": "file",
+      "file": "esModuleInterop.md",
+      "x": 1380,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_incremental",
+      "type": "file",
+      "file": "incremental.md",
+      "x": 1580,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_isolatedmodules",
+      "type": "file",
+      "file": "isolatedModules.md",
+      "x": 980,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_jsx",
+      "type": "file",
+      "file": "jsx.md",
+      "x": 1180,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_module",
+      "type": "file",
+      "file": "module.md",
+      "x": 1380,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_moduleresolution",
+      "type": "file",
+      "file": "moduleResolution.md",
+      "x": 1580,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_noemit",
+      "type": "file",
+      "file": "noEmit.md",
+      "x": 980,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_paths",
+      "type": "file",
+      "file": "paths.md",
+      "x": 1180,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_plugins",
+      "type": "file",
+      "file": "plugins.md",
+      "x": 1380,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_resolvejsonmodule",
+      "type": "file",
+      "file": "resolveJsonModule.md",
+      "x": 1580,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_skiplibcheck",
+      "type": "file",
+      "file": "skipLibCheck.md",
+      "x": 980,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_strict",
+      "type": "file",
+      "file": "strict.md",
+      "x": 1180,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_target",
+      "type": "file",
+      "file": "target.md",
+      "x": 1380,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g2",
+      "type": "group",
+      "label": "include",
+      "x": 1920,
+      "y": 0,
+      "width": 880,
+      "height": 420,
+      "color": "3"
+    },
+    {
+      "id": "n_ref_mts",
+      "type": "file",
+      "file": "dot-mts.md",
+      "x": 1940,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_ts",
+      "type": "file",
+      "file": "dot-ts.md",
+      "x": 2140,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_tsx",
+      "type": "file",
+      "file": "dot-tsx.md",
+      "x": 2340,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_next_dev_types_ts",
+      "type": "file",
+      "file": "dot-nextdevtypes.ts.md",
+      "x": 2540,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_next_types_ts",
+      "type": "file",
+      "file": "dot-nexttypes.ts.md",
+      "x": 1940,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_exclude",
+      "type": "file",
+      "file": "exclude.md",
+      "x": 2140,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_include",
+      "type": "file",
+      "file": "include.md",
+      "x": 2340,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_next_env_d_ts",
+      "type": "file",
+      "file": "next-env.d.ts.md",
+      "x": 2540,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_node_modules",
+      "type": "file",
+      "file": "node_modules.md",
+      "x": 1940,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig",
+      "type": "file",
+      "file": "tsconfig.json.md",
+      "x": 2140,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g3",
+      "type": "group",
+      "label": "package.json",
+      "x": 2880,
+      "y": 0,
+      "width": 660,
+      "height": 420,
+      "color": "4"
+    },
+    {
+      "id": "n_package_scripts_build",
+      "type": "file",
+      "file": "build.md",
+      "x": 2900,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_dev",
+      "type": "file",
+      "file": "dev.md",
+      "x": 3100,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_lint",
+      "type": "file",
+      "file": "lint.md",
+      "x": 3300,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_name",
+      "type": "file",
+      "file": "name.md",
+      "x": 2900,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package",
+      "type": "file",
+      "file": "package.json.md",
+      "x": 3100,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_private",
+      "type": "file",
+      "file": "private.md",
+      "x": 3300,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts",
+      "type": "file",
+      "file": "scripts.md",
+      "x": 2900,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_start",
+      "type": "file",
+      "file": "start.md",
+      "x": 3100,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_version",
+      "type": "file",
+      "file": "version.md",
+      "x": 3300,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g4",
+      "type": "group",
+      "label": "dependencies",
+      "x": 0,
+      "y": 600,
+      "width": 660,
+      "height": 420,
+      "color": "5"
+    },
+    {
+      "id": "n_package_dependencies",
+      "type": "file",
+      "file": "dependencies.md",
+      "x": 20,
+      "y": 680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_next",
+      "type": "file",
+      "file": "next.md",
+      "x": 220,
+      "y": 680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_next",
+      "type": "file",
+      "file": "next_1.md",
+      "x": 420,
+      "y": 680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_react",
+      "type": "file",
+      "file": "react.md",
+      "x": 20,
+      "y": 760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_react",
+      "type": "file",
+      "file": "react_1.md",
+      "x": 220,
+      "y": 760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_react_dom",
+      "type": "file",
+      "file": "react-dom.md",
+      "x": 420,
+      "y": 760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_react_dom",
+      "type": "file",
+      "file": "react-dom_1.md",
+      "x": 20,
+      "y": 840,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g5",
+      "type": "group",
+      "label": "layout.tsx",
+      "x": 960,
+      "y": 600,
+      "width": 660,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "n_src_app_layout_rootlayout",
+      "type": "file",
+      "file": "RootLayout().md",
+      "x": 980,
+      "y": 680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_app_layout_geistmono",
+      "type": "file",
+      "file": "geistMono.md",
+      "x": 1180,
+      "y": 680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_app_layout_geistsans",
+      "type": "file",
+      "file": "geistSans.md",
+      "x": 1380,
+      "y": 680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_app_layout",
+      "type": "file",
+      "file": "layout.tsx.md",
+      "x": 980,
+      "y": 760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_app_layout_metadata",
+      "type": "file",
+      "file": "metadata.md",
+      "x": 1180,
+      "y": 760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g6",
+      "type": "group",
+      "label": "lib",
+      "x": 1920,
+      "y": 600,
+      "width": 600,
+      "height": 400,
+      "color": "1"
+    },
+    {
+      "id": "n_ref_dom",
+      "type": "file",
+      "file": "dom.md",
+      "x": 1940,
+      "y": 680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_dom_iterable",
+      "type": "file",
+      "file": "dom.iterable.md",
+      "x": 2140,
+      "y": 680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_esnext",
+      "type": "file",
+      "file": "esnext.md",
+      "x": 1940,
+      "y": 760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_lib",
+      "type": "file",
+      "file": "lib.md",
+      "x": 2140,
+      "y": 760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g7",
+      "type": "group",
+      "label": "eslint.config.mjs",
+      "x": 2880,
+      "y": 600,
+      "width": 600,
+      "height": 400,
+      "color": "2"
+    },
+    {
+      "id": "n_eslint_config",
+      "type": "file",
+      "file": "eslint.config.mjs.md",
+      "x": 2900,
+      "y": 680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eslint_config_eslintconfig",
+      "type": "file",
+      "file": "eslintConfig.md",
+      "x": 3100,
+      "y": 680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g8",
+      "type": "group",
+      "label": "next.config.ts",
+      "x": 0,
+      "y": 1100,
+      "width": 600,
+      "height": 400,
+      "color": "3"
+    },
+    {
+      "id": "n_next_config",
+      "type": "file",
+      "file": "next.config.ts.md",
+      "x": 20,
+      "y": 1180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_next_config_nextconfig",
+      "type": "file",
+      "file": "nextConfig.md",
+      "x": 220,
+      "y": 1180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g9",
+      "type": "group",
+      "label": "page.tsx",
+      "x": 960,
+      "y": 1100,
+      "width": 600,
+      "height": 400,
+      "color": "4"
+    },
+    {
+      "id": "n_src_app_page_home",
+      "type": "file",
+      "file": "Home().md",
+      "x": 980,
+      "y": 1180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_app_page",
+      "type": "file",
+      "file": "page.tsx.md",
+      "x": 1180,
+      "y": 1180,
+      "width": 180,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_eslint_config_eslint_config_eslintconfig",
+      "fromNode": "n_eslint_config",
+      "toNode": "n_eslint_config_eslintconfig",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_next_config_next_config_nextconfig",
+      "fromNode": "n_next_config",
+      "toNode": "n_next_config_nextconfig",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_package_dependencies",
+      "fromNode": "n_package",
+      "toNode": "n_package_dependencies",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_package_devdependencies",
+      "fromNode": "n_package",
+      "toNode": "n_package_devdependencies",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_package_name",
+      "fromNode": "n_package",
+      "toNode": "n_package_name",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_package_private",
+      "fromNode": "n_package",
+      "toNode": "n_package_private",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_package_scripts",
+      "fromNode": "n_package",
+      "toNode": "n_package_scripts",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_package_version",
+      "fromNode": "n_package",
+      "toNode": "n_package_version",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_scripts_package_scripts_build",
+      "fromNode": "n_package_scripts",
+      "toNode": "n_package_scripts_build",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_scripts_package_scripts_dev",
+      "fromNode": "n_package_scripts",
+      "toNode": "n_package_scripts_dev",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_scripts_package_scripts_lint",
+      "fromNode": "n_package_scripts",
+      "toNode": "n_package_scripts_lint",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_scripts_package_scripts_start",
+      "fromNode": "n_package_scripts",
+      "toNode": "n_package_scripts_start",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_package_dependencies_next",
+      "fromNode": "n_package_dependencies",
+      "toNode": "n_package_dependencies_next",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_package_dependencies_react",
+      "fromNode": "n_package_dependencies",
+      "toNode": "n_package_dependencies_react",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_package_dependencies_react_dom",
+      "fromNode": "n_package_dependencies",
+      "toNode": "n_package_dependencies_react_dom",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_next_next",
+      "fromNode": "n_package_dependencies_next",
+      "toNode": "n_next",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_react_react",
+      "fromNode": "n_package_dependencies_react",
+      "toNode": "n_react",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_react_dom_react_dom",
+      "fromNode": "n_package_dependencies_react_dom",
+      "toNode": "n_react_dom",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_package_devdependencies_babel_plugin_react_compiler",
+      "fromNode": "n_package_devdependencies",
+      "toNode": "n_package_devdependencies_babel_plugin_react_compiler",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_package_devdependencies_eslint",
+      "fromNode": "n_package_devdependencies",
+      "toNode": "n_package_devdependencies_eslint",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_package_devdependencies_eslint_config_next",
+      "fromNode": "n_package_devdependencies",
+      "toNode": "n_package_devdependencies_eslint_config_next",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_package_devdependencies_types_node",
+      "fromNode": "n_package_devdependencies",
+      "toNode": "n_package_devdependencies_types_node",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_package_devdependencies_types_react",
+      "fromNode": "n_package_devdependencies",
+      "toNode": "n_package_devdependencies_types_react",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_package_devdependencies_types_react_dom",
+      "fromNode": "n_package_devdependencies",
+      "toNode": "n_package_devdependencies_types_react_dom",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_package_devdependencies_typescript",
+      "fromNode": "n_package_devdependencies",
+      "toNode": "n_package_devdependencies_typescript",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_types_node_types_node",
+      "fromNode": "n_package_devdependencies_types_node",
+      "toNode": "n_types_node",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_types_react_types_react",
+      "fromNode": "n_package_devdependencies_types_react",
+      "toNode": "n_types_react",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_types_react_dom_types_react_dom",
+      "fromNode": "n_package_devdependencies_types_react_dom",
+      "toNode": "n_types_react_dom",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_babel_plugin_react_compiler_babel_plugin_react_compiler",
+      "fromNode": "n_package_devdependencies_babel_plugin_react_compiler",
+      "toNode": "n_babel_plugin_react_compiler",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_eslint_eslint",
+      "fromNode": "n_package_devdependencies_eslint",
+      "toNode": "n_eslint",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_eslint_config_next_eslint_config_next",
+      "fromNode": "n_package_devdependencies_eslint_config_next",
+      "toNode": "n_eslint_config_next",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_typescript_typescript",
+      "fromNode": "n_package_devdependencies_typescript",
+      "toNode": "n_typescript",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_app_layout_src_app_layout_geistmono",
+      "fromNode": "n_src_app_layout",
+      "toNode": "n_src_app_layout_geistmono",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_app_layout_src_app_layout_geistsans",
+      "fromNode": "n_src_app_layout",
+      "toNode": "n_src_app_layout_geistsans",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_app_layout_src_app_layout_metadata",
+      "fromNode": "n_src_app_layout",
+      "toNode": "n_src_app_layout_metadata",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_app_layout_src_app_layout_rootlayout",
+      "fromNode": "n_src_app_layout",
+      "toNode": "n_src_app_layout_rootlayout",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_app_page_src_app_page_home",
+      "fromNode": "n_src_app_page",
+      "toNode": "n_src_app_page_home",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_tsconfig_tsconfig_compileroptions",
+      "fromNode": "n_tsconfig",
+      "toNode": "n_tsconfig_compileroptions",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_tsconfig_tsconfig_exclude",
+      "fromNode": "n_tsconfig",
+      "toNode": "n_tsconfig_exclude",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_tsconfig_tsconfig_include",
+      "fromNode": "n_tsconfig",
+      "toNode": "n_tsconfig_include",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_tsconfig_compileroptions_tsconfig_compileroptions_allowjs",
+      "fromNode": "n_tsconfig_compileroptions",
+      "toNode": "n_tsconfig_compileroptions_allowjs",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_tsconfig_compileroptions_tsconfig_compileroptions_esmoduleinterop",
+      "fromNode": "n_tsconfig_compileroptions",
+      "toNode": "n_tsconfig_compileroptions_esmoduleinterop",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_tsconfig_compileroptions_tsconfig_compileroptions_incremental",
+      "fromNode": "n_tsconfig_compileroptions",
+      "toNode": "n_tsconfig_compileroptions_incremental",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_tsconfig_compileroptions_tsconfig_compileroptions_isolatedmodules",
+      "fromNode": "n_tsconfig_compileroptions",
+      "toNode": "n_tsconfig_compileroptions_isolatedmodules",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_tsconfig_compileroptions_tsconfig_compileroptions_jsx",
+      "fromNode": "n_tsconfig_compileroptions",
+      "toNode": "n_tsconfig_compileroptions_jsx",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_tsconfig_compileroptions_tsconfig_compileroptions_lib",
+      "fromNode": "n_tsconfig_compileroptions",
+      "toNode": "n_tsconfig_compileroptions_lib",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_tsconfig_compileroptions_tsconfig_compileroptions_module",
+      "fromNode": "n_tsconfig_compileroptions",
+      "toNode": "n_tsconfig_compileroptions_module",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_tsconfig_compileroptions_tsconfig_compileroptions_moduleresolution",
+      "fromNode": "n_tsconfig_compileroptions",
+      "toNode": "n_tsconfig_compileroptions_moduleresolution",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_tsconfig_compileroptions_tsconfig_compileroptions_noemit",
+      "fromNode": "n_tsconfig_compileroptions",
+      "toNode": "n_tsconfig_compileroptions_noemit",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_tsconfig_compileroptions_tsconfig_compileroptions_paths",
+      "fromNode": "n_tsconfig_compileroptions",
+      "toNode": "n_tsconfig_compileroptions_paths",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_tsconfig_compileroptions_tsconfig_compileroptions_plugins",
+      "fromNode": "n_tsconfig_compileroptions",
+      "toNode": "n_tsconfig_compileroptions_plugins",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_tsconfig_compileroptions_tsconfig_compileroptions_resolvejsonmodule",
+      "fromNode": "n_tsconfig_compileroptions",
+      "toNode": "n_tsconfig_compileroptions_resolvejsonmodule",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_tsconfig_compileroptions_tsconfig_compileroptions_skiplibcheck",
+      "fromNode": "n_tsconfig_compileroptions",
+      "toNode": "n_tsconfig_compileroptions_skiplibcheck",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_tsconfig_compileroptions_tsconfig_compileroptions_strict",
+      "fromNode": "n_tsconfig_compileroptions",
+      "toNode": "n_tsconfig_compileroptions_strict",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_tsconfig_compileroptions_tsconfig_compileroptions_target",
+      "fromNode": "n_tsconfig_compileroptions",
+      "toNode": "n_tsconfig_compileroptions_target",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_tsconfig_compileroptions_lib_ref_dom",
+      "fromNode": "n_tsconfig_compileroptions_lib",
+      "toNode": "n_ref_dom",
+      "label": "extends [EXTRACTED]"
+    },
+    {
+      "id": "e_tsconfig_compileroptions_lib_ref_dom_iterable",
+      "fromNode": "n_tsconfig_compileroptions_lib",
+      "toNode": "n_ref_dom_iterable",
+      "label": "extends [EXTRACTED]"
+    },
+    {
+      "id": "e_tsconfig_compileroptions_lib_ref_esnext",
+      "fromNode": "n_tsconfig_compileroptions_lib",
+      "toNode": "n_ref_esnext",
+      "label": "extends [EXTRACTED]"
+    },
+    {
+      "id": "e_tsconfig_include_ref_mts",
+      "fromNode": "n_tsconfig_include",
+      "toNode": "n_ref_mts",
+      "label": "extends [EXTRACTED]"
+    },
+    {
+      "id": "e_tsconfig_include_ref_next_dev_types_ts",
+      "fromNode": "n_tsconfig_include",
+      "toNode": "n_ref_next_dev_types_ts",
+      "label": "extends [EXTRACTED]"
+    },
+    {
+      "id": "e_tsconfig_include_ref_next_env_d_ts",
+      "fromNode": "n_tsconfig_include",
+      "toNode": "n_ref_next_env_d_ts",
+      "label": "extends [EXTRACTED]"
+    },
+    {
+      "id": "e_tsconfig_include_ref_next_types_ts",
+      "fromNode": "n_tsconfig_include",
+      "toNode": "n_ref_next_types_ts",
+      "label": "extends [EXTRACTED]"
+    },
+    {
+      "id": "e_tsconfig_include_ref_ts",
+      "fromNode": "n_tsconfig_include",
+      "toNode": "n_ref_ts",
+      "label": "extends [EXTRACTED]"
+    },
+    {
+      "id": "e_tsconfig_include_ref_tsx",
+      "fromNode": "n_tsconfig_include",
+      "toNode": "n_ref_tsx",
+      "label": "extends [EXTRACTED]"
+    },
+    {
+      "id": "e_tsconfig_exclude_ref_node_modules",
+      "fromNode": "n_tsconfig_exclude",
+      "toNode": "n_ref_node_modules",
+      "label": "extends [EXTRACTED]"
+    }
+  ]
+}
